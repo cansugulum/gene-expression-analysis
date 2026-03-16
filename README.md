@@ -1,10 +1,3 @@
----
-title: "Differential Gene Expression Analysis (GSE70947)"
-author: "Cansu Gulum"
-date: "2026-03-16"
-output: html_document
----
-
 # Differential Gene Expression Analysis (GSE70947)
 
 This project performs a differential gene expression analysis using a public GEO dataset.
